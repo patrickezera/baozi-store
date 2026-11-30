@@ -120,7 +120,7 @@ As requisições POST recebem dados no formato JSON.
 ## Como executar o projeto
 
 **Pré-requisitos:**
-- Java JDK 26 ou compatível com a configuração do projeto.
+- Java JDK 25 ou compatível com a configuração do projeto.
 - Maven (opcional, pois o projeto possui Maven Wrapper).
 
 **Execução pelo terminal:**
