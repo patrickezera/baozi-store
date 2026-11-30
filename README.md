@@ -109,8 +109,8 @@ As requisições POST recebem dados no formato JSON.
 
 ```json
 {
-  "clienteId": 65,
-  "produtoId": 33,
+  "clienteId": 1,
+  "produtoId": 1,
   "quantidade": 3
 }
 ```
