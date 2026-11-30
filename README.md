@@ -6,7 +6,7 @@ O projeto foi desenvolvido como atividade acadêmica da disciplina de Desenvolvi
 
 ## Tecnologias utilizadas
 
-- **Java 26** – Linguagem de programação.
+- **Java 25** – Linguagem de programação.
 - **Spring Boot 4.2.0** – Framework para desenvolvimento da aplicação.
 - **Spring Web** – Criação e gerenciamento dos endpoints HTTP.
 - **Spring Data JPA** – Persistência e acesso aos dados.
