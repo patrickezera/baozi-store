@@ -115,6 +115,8 @@ As requisições POST recebem dados no formato JSON.
 }
 ```
 
+**Observação:** Antes de cadastrar um pedido, é necessário que os registros do cliente e do produto já estejam cadastrados no sistema. Os valores informados nos campos `clienteId` e `produtoId` devem corresponder aos identificadores existentes no banco de dados. Portanto, os IDs utilizados no exemplo são ilustrativos e podem variar conforme os registros cadastrados.
+
 ## Como executar o projeto
 
 **Pré-requisitos:**
